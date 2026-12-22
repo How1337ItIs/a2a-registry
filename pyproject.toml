@@ -28,7 +28,7 @@ classifiers = [
 # Core dependencies for registry scripts
 dependencies = [
     "jsonschema>=4.20.0",
-    "requests>=2.31.0",
+    "requests>=2.33.0",
 ]
 
 [project.optional-dependencies]
